@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Y. Razab Nisha — Profile</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f7f6f3;
+    color: #1a1a1a;
+    min-height: 100vh;
+    padding: 3rem 1rem;
+  }
+
+  .page {
+    max-width: 580px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #e8e6e0;
+    padding: 2.5rem;
+    animation: rise 0.5s ease both;
+  }
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(16px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* --- HEADER --- */
+  .header {
+    display: flex;
+    align-items: center;
+    gap: 1.1rem;
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid #eeece8;
+  }
+
+  .avatar {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: #1a1a1a;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    font-weight: 500;
+    flex-shrink: 0;
+    letter-spacing: 1px;
+  }
+
+  .name {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.55rem;
+    line-height: 1.1;
+    margin-bottom: 4px;
+    color: #1a1a1a;
+  }
+
+  .role {
+    font-size: 12.5px;
+    color: #888;
+    letter-spacing: 0.3px;
+  }
+
+  /* --- SECTIONS --- */
+  .section {
+    margin-bottom: 1.8rem;
+  }
+
+  .section-title {
+    font-size: 10.5px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #aaa;
+    margin-bottom: 0.75rem;
+  }
+
+  .about-text {
+    font-size: 14px;
+    line-height: 1.75;
+    color: #444;
+  }
+
+  /* --- SKILLS --- */
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .tag {
+    font-size: 12px;
+    padding: 4px 11px;
+    background: #f4f3f0;
+    border-radius: 20px;
+    color: #555;
+    border: 1px solid #e8e6e0;
+  }
+
+  /* --- PROJECTS --- */
+  .proj-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .proj-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 13px;
+    background: #f9f8f6;
+    border-radius: 8px;
+    border: 1px solid #eeece8;
+  }
+
+  .proj-name {
+    font-size: 13.5px;
+    color: #1a1a1a;
+    font-weight: 400;
+  }
+
+  .proj-stack {
+    font-size: 11px;
+    color: #bbb;
+    margin-top: 2px;
+  }
+
+  .badge {
+    font-size: 10.5px;
+    padding: 2px 9px;
+    border-radius: 20px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    margin-left: 10px;
+  }
+
+  .badge.live     { background: #eaf6ef; color: #2e7d52; }
+  .badge.done     { background: #f0f0f0; color: #888; }
+  .badge.progress { background: #fff8e6; color: #996600; }
+
+  /* --- CERTS --- */
+  .cert-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .cert-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 13px;
+    background: #f9f8f6;
+    border-radius: 8px;
+    border: 1px solid #eeece8;
+  }
+
+  .cert-icon {
+    font-size: 16px;
+    color: #bbb;
+    flex-shrink: 0;
+  }
+
+  .cert-name {
+    font-size: 13.5px;
+    color: #1a1a1a;
+  }
+
+  .cert-by {
+    font-size: 11px;
+    color: #bbb;
+    margin-top: 1px;
+  }
+
+  /* --- CONTACT --- */
+  .contact-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .contact-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-family: 'DM Sans', sans-serif;
+    color: #1a1a1a;
+    text-decoration: none;
+    padding: 7px 14px;
+    border: 1px solid #e0ddd8;
+    border-radius: 8px;
+    background: #fff;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+  }
+
+  .contact-btn:hover {
+    background: #f4f3f0;
+    border-color: #ccc;
+  }
+
+  .contact-btn svg {
+    width: 15px;
+    height: 15px;
+    stroke: #888;
+    fill: none;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+  }
+
+  /* --- FOOTER --- */
+  .footer {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #eeece8;
+    font-size: 11.5px;
+    color: #ccc;
+    text-align: center;
+  }
+
+  @media (max-width: 480px) {
+    .page { padding: 1.75rem 1.25rem; }
+    .name { font-size: 1.3rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="avatar">YN</div>
+    <div>
+      <div class="name">Y. Razab Nisha</div>
+      <div class="role">Aspiring Full Stack Developer &nbsp;·&nbsp; Class Topper</div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <div class="section">
+    <div class="section-title">About</div>
+    <p class="about-text">
+      Passionate about building web applications from front to back. A class topper with strong communication skills and emotional intelligence, I enjoy collaborating with teams and solving problems with clean, thoughtful code.
+    </p>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section">
+    <div class="section-title">Skills</div>
+    <div class="tags">
+      <span class="tag">HTML</span>
+      <span class="tag">CSS</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">Python</span>
+      <span class="tag">React</span>
+      <span class="tag">Node.js</span>
+      <span class="tag">SQL</span>
+      <span class="tag">Communication</span>
+      <span class="tag">Emotional Intelligence</span>
+    </div>
+  </div>
+
+  <!-- PROJECTS -->
+  <div class="section">
+    <div class="section-title">Projects</div>
+    <div class="proj-list">
+
+      <div class="proj-item">
+        <div>
+          <div class="proj-name">Portfolio Website</div>
+          <div class="proj-stack">HTML · CSS · JavaScript</div>
+        </div>
+        <span class="badge live">Live</span>
+      </div>
+
+      <div class="proj-item">
+        <div>
+          <div class="proj-name">Full Stack To-Do App</div>
+          <div class="proj-stack">React · Node.js · MongoDB</div>
+        </div>
+        <span class="badge done">Completed</span>
+      </div>
+
+      <div class="proj-item">
+        <div>
+          <div class="proj-name">Student Result System</div>
+          <div class="proj-stack">Python · SQL</div>
+        </div>
+        <span class="badge done">Completed</span>
+      </div>
+
+      <div class="proj-item">
+        <div>
+          <div class="proj-name">E-Commerce Frontend</div>
+          <div class="proj-stack">HTML · CSS · JavaScript</div>
+        </div>
+        <span class="badge progress">In Progress</span>
+      </div>
+
+      <div class="proj-item">
+        <div>
+          <div class="proj-name">Chat Application</div>
+          <div class="proj-stack">Node.js · Socket.IO</div>
+        </div>
+        <span class="badge progress">In Progress</span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CERTIFICATES -->
+  <div class="section">
+    <div class="section-title">Certificates</div>
+    <div class="cert-list">
+
+      <div class="cert-item">
+        <svg class="cert-icon" viewBox="0 0 24 24" fill="none" stroke="#bbb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M8.56 14.3 7 22l5-3 5 3-1.56-7.7"/></svg>
+        <div>
+          <div class="cert-name">HP LIFE — Digital Skills Program</div>
+          <div class="cert-by">HP Foundation</div>
+        </div>
+      </div>
+
+      <div class="cert-item">
+        <svg class="cert-icon" viewBox="0 0 24 24" fill="none" stroke="#bbb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M8.56 14.3 7 22l5-3 5 3-1.56-7.7"/></svg>
+        <div>
+          <div class="cert-name">Coursera Certification</div>
+          <div class="cert-by">Coursera</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="section">
+    <div class="section-title">Contact</div>
+    <div class="contact-row">
+
+      <a class="contact-btn" href="mailto:razabnisha@email.com">
+        <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+        Email
+      </a>
+
+      <a class="contact-btn" href="#">
+        <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        GitHub
+      </a>
+
+      <a class="contact-btn" href="#">
+        <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        LinkedIn
+      </a>
+
+    </div>
+  </div>
+
+  <div class="footer">Y. Razab Nisha &nbsp;·&nbsp; 2025</div>
+
+</div>
+
+</body>
+</html>
